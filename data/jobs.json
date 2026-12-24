@@ -352,17 +352,6 @@
     "apply_url": "https://alayacare.com/open-positions?gh_jid=8997995002"
   },
   {
-    "company": "Stripe",
-    "title": "Staff Product Designer",
-    "location": "Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T21:14:11Z",
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8432336"
-  },
-  {
     "company": "Sherweb",
     "title": "Product Owner, Integration Hub",
     "location": "Québec, Province, QC, Canada",
@@ -691,6 +680,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-03T05:00:00Z",
     "apply_url": "https://careers-adastragrp.icims.com/jobs/6048/forward-deployment-engineer/job?in_iframe=1"
+  },
+  {
+    "company": "Sherweb",
+    "title": "Specialist, Marketplace Product",
+    "location": "Québec, Province, QC, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-02T01:45:18Z",
+    "apply_url": "https://recruiting.ultipro.ca/SHE5001SHER/JobBoard/167a1750-904f-40d0-baae-97445bab89ea/OpportunityDetail?opportunityId=6347cc0a-1fa8-46e9-a3a4-b44a9d9d57a9"
   },
   {
     "company": "University of Alberta",
