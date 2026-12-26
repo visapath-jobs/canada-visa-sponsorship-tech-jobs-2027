@@ -11,17 +11,6 @@
     "apply_url": "https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda/application"
   },
   {
-    "company": "Cohere",
-    "title": "Performance Marketing Manager, PLG",
-    "location": "Toronto; San Francisco; US Remote; Canada; New York; Montreal",
-    "country": "CA",
-    "salary": "USD 165,000–210,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T19:39:07Z",
-    "apply_url": "https://jobs.ashbyhq.com/cohere/d3d72156-4d65-4c78-932b-534edb7bee2e/application"
-  },
-  {
     "company": "EBC Inc.",
     "title": "electrical engineer",
     "location": "Campbell River (BC)",
@@ -53,6 +42,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-18T02:19:10Z",
     "apply_url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c/application"
+  },
+  {
+    "company": "Cohere",
+    "title": "Software Engineer, Product Infrastructure — Cloud Platform",
+    "location": "Canada; Ottawa; Toronto; Montreal",
+    "country": "CA",
+    "salary": "CAD 280,000–415,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-18T02:17:27Z",
+    "apply_url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8/application"
   },
   {
     "company": "Photonic",
@@ -187,6 +187,17 @@
     "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50850722"
   },
   {
+    "company": "Klue",
+    "title": "Senior Software Engineer, AI",
+    "location": "Toronto, Ontario",
+    "country": "CA",
+    "salary": "CAD 140,000–195,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-30T23:27:41Z",
+    "apply_url": "https://jobs.ashbyhq.com/klue/661ebeaf-86b3-4805-a7db-af720dc5069e/application"
+  },
+  {
     "company": "Maple Supply Chain Management Inc",
     "title": "data engineer",
     "location": "Markham (ON)",
@@ -264,6 +275,17 @@
     "apply_url": "https://fispan.bamboohr.com/careers/475"
   },
   {
+    "company": "Klue",
+    "title": "Staff Product Manager",
+    "location": "Vancouver, British Columbia; Toronto, Ontario",
+    "country": "CA",
+    "salary": "CAD 185,000–235,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-01T22:57:06Z",
+    "apply_url": "https://jobs.ashbyhq.com/klue/b8520907-ec93-4731-ab08-91453fbd19ad/application"
+  },
+  {
     "company": "Nature Fresh Farms",
     "title": "Software Developer",
     "location": "Leamington, ON, CA",
@@ -286,6 +308,17 @@
     "apply_url": "https://jobs.ashbyhq.com/cerebras/c2d428d4-b32d-46e8-ae5d-37fe54fb9bf7/application"
   },
   {
+    "company": "Cerebras Systems",
+    "title": "Applied Machine Learning Research Scientist",
+    "location": "Toronto, CAN; Sunnyvale, CA",
+    "country": "CA",
+    "salary": "CAD 131,976–181,467/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-03-05T22:03:05Z",
+    "apply_url": "https://jobs.ashbyhq.com/cerebras/d654a704-2c58-4ba6-9109-2c92aecb2503/application"
+  },
+  {
     "company": "Tempo",
     "title": "Founding Product Designer",
     "location": "Main Office - Toronto",
@@ -295,17 +328,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D83825&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29150"
-  },
-  {
-    "company": "True Talent Solutions Partners",
-    "title": "Agent Deployment Engineer",
-    "location": "Toronto",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-25T17:36:58Z",
-    "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/442637be-6512-467c-a5b2-1255811ab258/application"
   },
   {
     "company": "Dexterra",
@@ -770,17 +792,6 @@
     "apply_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4747"
   },
   {
-    "company": "Teknion Roy & Breton",
-    "title": "Designer - Marketing visuel et aménagement",
-    "location": "Lévis, Québec, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-11T20:01:31Z",
-    "apply_url": "https://carrieres.teknion.com/o/designer-marketing-visuel-et-amenagement/c/new"
-  },
-  {
     "company": "DeVry Greenhouses",
     "title": "Junior Data Analyst",
     "location": "Chilliwack, Canada",
@@ -1023,17 +1034,6 @@
     "apply_url": "https://jobs.lever.co/osedea/807ed57e-c8f6-4971-a4f3-0be594bfc950/apply"
   },
   {
-    "company": "OSEDEA",
-    "title": "Applied AI Scientist",
-    "location": "Montreal (EN)",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-01T18:32:03Z",
-    "apply_url": "https://jobs.lever.co/osedea/ebb1bdd7-fa2e-45a3-932d-f479ba0c31e1/apply"
-  },
-  {
     "company": "Moment Energy",
     "title": "Mechanical (Thermal/Vibration) Test Engineer",
     "location": "Surrey, BC",
@@ -1043,17 +1043,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-27T23:17:39Z",
     "apply_url": "https://job-boards.greenhouse.io/momentenergy/jobs/4470193009"
-  },
-  {
-    "company": "SkyBox Labs",
-    "title": "Senior Rendering Engineer (UE5)",
-    "location": "Burnaby, British Columbia",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-24T00:35:05Z",
-    "apply_url": "https://jobs.lever.co/skyboxlabs/dfb6e1c8-cdbe-4e67-a5b2-1b5c39cd9326/apply"
   },
   {
     "company": "La Vie en Rose",
@@ -1186,17 +1175,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-24T00:04:00Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/tc4Itu/jobs/product-marketing-manager_toronto_rkhyezsc"
-  },
-  {
-    "company": "Cerebras Systems",
-    "title": "AI Datacenter Infra engineer",
-    "location": "Toronto, CAN; Remote (US); Sunnyvale, CA",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-21T20:18:18Z",
-    "apply_url": "https://jobs.ashbyhq.com/cerebras/3a943706-87b4-4a0f-b1ac-70d1ff3d00e2/application"
   },
   {
     "company": "American Tall",
@@ -1386,28 +1364,6 @@
     "apply_url": "https://mobsquad.io/join-team/?gh_jid=4521772002"
   },
   {
-    "company": "agileDSS",
-    "title": "Développeur Big Data AWS",
-    "location": "Montréal, Québec, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://agiledss.recruitee.com/o/developpeur-big-data-aws/c/new"
-  },
-  {
-    "company": "agileDSS",
-    "title": "Développeur Big Data Databricks",
-    "location": "Montréal, Québec, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://agiledss.recruitee.com/o/developpeur-big-data-databricks/c/new"
-  },
-  {
     "company": "GIRO",
     "title": "Senior Data & Database Engineer",
     "location": "Montreal, Rosemont",
@@ -1417,6 +1373,39 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Dveloppeur-ou-Dveloppeuse-senior--technologies-et-architectures-de-donnes_R-100000333"
+  },
+  {
+    "company": "Huawei Technologies Canada Co., Ltd.",
+    "title": "Co-op Engineer - AI Software Engineering",
+    "location": "Markham, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering/c/new"
+  },
+  {
+    "company": "Huawei Technologies Canada Co., Ltd.",
+    "title": "Co-op Engineer - Machine Learning and AI Infrastructure",
+    "location": "Markham, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://huaweicanada.recruitee.com/o/co-op-engineer-machine-learning-and-ai-infrastructure/c/new"
+  },
+  {
+    "company": "Huawei Technologies Canada Co., Ltd.",
+    "title": "Co-op Researcher - Machine Learning, Speech & Audio AI",
+    "location": "Markham, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-speech-audio-ai/c/new"
   },
   {
     "company": "Resmed",
