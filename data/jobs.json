@@ -1,16 +1,5 @@
 [
   {
-    "company": "Cohere",
-    "title": "Technical Program Manager, AI Delivery for Public Sector & Defence, Canada",
-    "location": "Ottawa; Toronto; Montreal",
-    "country": "CA",
-    "salary": "CAD 200,000–245,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-22T19:27:07Z",
-    "apply_url": "https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda/application"
-  },
-  {
     "company": "EBC Inc.",
     "title": "electrical engineer",
     "location": "Campbell River (BC)",
@@ -34,17 +23,6 @@
   },
   {
     "company": "Cohere",
-    "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
-    "location": "Toronto; Canada",
-    "country": "CA",
-    "salary": "CAD 280,000–415,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-18T02:19:10Z",
-    "apply_url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c/application"
-  },
-  {
-    "company": "Cohere",
     "title": "Software Engineer, Product Infrastructure — Cloud Platform",
     "location": "Canada; Ottawa; Toronto; Montreal",
     "country": "CA",
@@ -64,17 +42,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T00:00:00Z",
     "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50971336"
-  },
-  {
-    "company": "Wealthsimple Technologies",
-    "title": "Graphic & Motion Designer, Growth",
-    "location": "Remote (Canada)",
-    "country": "CA",
-    "salary": "CAD 73,600–92,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-17T14:49:18Z",
-    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/d7faccd9-76a6-4b22-85c0-bb5d522fd7f2/application"
   },
   {
     "company": "Sophos",
@@ -108,6 +75,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T21:44:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&ccId=19000101_000001&lang=en_US&jobId=9202700962429_152&source=CC2"
+  },
+  {
+    "company": "Cohere",
+    "title": "Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)",
+    "location": "Canada; Calgary; Vancouver; Toronto; Montreal",
+    "country": "CA",
+    "salary": "CAD 30/hour",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T19:56:03Z",
+    "apply_url": "https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31/application"
   },
   {
     "company": "ARxIUM INC",
@@ -209,6 +187,17 @@
     "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691"
   },
   {
+    "company": "Cohere",
+    "title": "Software Engineer (ML Workload Platform)",
+    "location": "Canada",
+    "country": "CA",
+    "salary": "USD 175,000–325,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-19T00:07:49Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/kIkzZq/jobs/software-engineer-ml-workload-platform_ca_hcyzlebu"
+  },
+  {
     "company": "Wealthsimple Technologies",
     "title": "Senior Data Scientist, Banking Data",
     "location": "Remote (Canada)",
@@ -306,6 +295,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-06-29T19:01:00Z",
     "apply_url": "https://jobs.ashbyhq.com/cerebras/c2d428d4-b32d-46e8-ae5d-37fe54fb9bf7/application"
+  },
+  {
+    "company": "Neo Financial",
+    "title": "Senior Analyst, Credit Risk",
+    "location": "Calgary, AB; Toronto, ON",
+    "country": "CA",
+    "salary": "CAD 70,000–110,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-05-28T18:46:36Z",
+    "apply_url": "https://jobs.ashbyhq.com/neofinancial/f9c3ac20-efe3-4e1a-986a-80a3dfd4b487/application"
   },
   {
     "company": "Cerebras Systems",
@@ -550,17 +550,6 @@
     "apply_url": "https://pfg.wd3.myworkdayjobs.com/PFGCareers/job/Langley-Office---Langley-BC/Data-Analyst-2_R-00042427"
   },
   {
-    "company": "Neo Financial",
-    "title": "Account Manager, Partnerships",
-    "location": "Calgary, AB",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T16:04:38Z",
-    "apply_url": "https://jobs.ashbyhq.com/neofinancial/07c36306-ecb6-4647-903c-f7b40b5ba2b6/application"
-  },
-  {
     "company": "Pattison Food Group",
     "title": "Data Engineer 2",
     "location": "Langley Office - Langley BC",
@@ -627,17 +616,6 @@
     "apply_url": "https://jobs.dayforcehcm.com/en-CA/bpapointca/CANDIDATEPORTAL/jobs/8965/apply"
   },
   {
-    "company": "Pomerleau",
-    "title": "Bid Manager - Toronto",
-    "location": "Toronto, ON",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/Bid-Manager-Toronto/4488"
-  },
-  {
     "company": "Royal Bank of Canada",
     "title": "Data Engineer (Client, Finance & Payments Data Domain)",
     "location": "TORONTO, Ontario, Canada",
@@ -658,17 +636,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T00:00:00Z",
     "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000193353"
-  },
-  {
-    "company": "Foodtastic",
-    "title": "Regional Operations Manager- Central Ontario",
-    "location": "Mississauga, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T00:00:00Z",
-    "apply_url": "https://foodtastic.bamboohr.com/careers/416"
   },
   {
     "company": "Pomerleau",
@@ -724,6 +691,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T00:00:00Z",
     "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/Directeur-trice-de-projets-Civil-Infrastructure-Future-opporutnit/4480"
+  },
+  {
+    "company": "Pomerleau",
+    "title": "Gérant·e de projets - Civil & Infrastructure - Future opporutnité",
+    "location": "Dorval, QC Montreal, QC Quebec, QC",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/G-rant-e-de-projets-Civil-Infrastructure-Future-opporutnit/4478"
   },
   {
     "company": "Royal Bank of Canada",
@@ -790,6 +768,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-14T00:00:00Z",
     "apply_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4747"
+  },
+  {
+    "company": "Teknion Roy & Breton",
+    "title": "Designer - Marketing visuel et aménagement",
+    "location": "Lévis, Québec, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-11T20:01:31Z",
+    "apply_url": "https://carrieres.teknion.com/o/designer-marketing-visuel-et-amenagement/c/new"
   },
   {
     "company": "DeVry Greenhouses",
@@ -977,6 +966,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-20T05:00:00Z",
     "apply_url": "https://careers-adastragrp.icims.com/jobs/5989/data-%26-analytics-lead-%28finance-accounting%29/job?in_iframe=1"
+  },
+  {
+    "company": "Neo Financial",
+    "title": "Technical Product Manager",
+    "location": "Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-18T20:32:25Z",
+    "apply_url": "https://jobs.ashbyhq.com/neofinancial/6f4727b7-8d2d-4da5-9591-df66f62d6239/application"
   },
   {
     "company": "Gastronomous Technologies Inc.",
@@ -1188,6 +1188,17 @@
     "apply_url": "https://jobs.lever.co/americantall/b51427ac-f215-47b4-9153-0fc8598ecb3b/apply"
   },
   {
+    "company": "Neo Financial",
+    "title": "Data Science - Future Opportunities",
+    "location": "Calgary, AB",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-09-16T22:16:25Z",
+    "apply_url": "https://jobs.ashbyhq.com/neofinancial/f1aa04a8-de2c-4012-a91f-a370ed560116/application"
+  },
+  {
     "company": "Nokia",
     "title": "Principal Electrical Engineer",
     "location": "Canada",
@@ -1210,6 +1221,17 @@
     "apply_url": "https://careers.brp.com/global/en/job/36325"
   },
   {
+    "company": "Neo Financial",
+    "title": "Product Leadership - Future Opportunities",
+    "location": "Calgary, AB",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-08-10T20:59:08Z",
+    "apply_url": "https://jobs.ashbyhq.com/neofinancial/c107582d-4631-4a9b-a56a-730c82ae47aa/application"
+  },
+  {
     "company": "Curinos",
     "title": "Manager, Delivery Data Science",
     "location": "Toronto, ON, CA",
@@ -1219,17 +1241,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-08-05T18:56:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&ccId=19000101_000001&lang=en_US&jobId=9202352117212_1&source=CC2"
-  },
-  {
-    "company": "Dexterra",
-    "title": "Senior Financial Analyst",
-    "location": "Mississauga, ON, ca",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-07-06T15:07:50Z",
-    "apply_url": "https://jobs.smartrecruiters.com/Dexterra/744000136039798-senior-financial-analyst?oga=true"
   },
   {
     "company": "Engineered Intelligence Inc.",
