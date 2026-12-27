@@ -33,17 +33,6 @@
     "apply_url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8/application"
   },
   {
-    "company": "Cohere",
-    "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
-    "location": "Ottawa; Canada",
-    "country": "CA",
-    "salary": "CAD 215,000–385,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-18T01:41:50Z",
-    "apply_url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0/application"
-  },
-  {
     "company": "Photonic",
     "title": "data engineer",
     "location": "CA",
@@ -198,6 +187,17 @@
     "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691"
   },
   {
+    "company": "Cohere",
+    "title": "Software Engineer (ML Workload Platform)",
+    "location": "Canada",
+    "country": "CA",
+    "salary": "USD 175,000–325,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-19T00:07:49Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/kIkzZq/jobs/software-engineer-ml-workload-platform_ca_hcyzlebu"
+  },
+  {
     "company": "Wealthsimple Technologies",
     "title": "Senior Data Scientist, Banking Data",
     "location": "Remote (Canada)",
@@ -306,6 +306,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-05-28T18:46:36Z",
     "apply_url": "https://jobs.ashbyhq.com/neofinancial/f9c3ac20-efe3-4e1a-986a-80a3dfd4b487/application"
+  },
+  {
+    "company": "Cerebras Systems",
+    "title": "Applied Machine Learning Research Scientist",
+    "location": "Toronto, CAN; Sunnyvale, CA",
+    "country": "CA",
+    "salary": "CAD 131,976–181,467/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-03-05T22:03:05Z",
+    "apply_url": "https://jobs.ashbyhq.com/cerebras/d654a704-2c58-4ba6-9109-2c92aecb2503/application"
   },
   {
     "company": "Tempo",
@@ -1164,17 +1175,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-24T00:04:00Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/tc4Itu/jobs/product-marketing-manager_toronto_rkhyezsc"
-  },
-  {
-    "company": "Cerebras Systems",
-    "title": "AI Datacenter Infra engineer",
-    "location": "Toronto, CAN; Remote (US); Sunnyvale, CA",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-21T20:18:18Z",
-    "apply_url": "https://jobs.ashbyhq.com/cerebras/3a943706-87b4-4a0f-b1ac-70d1ff3d00e2/application"
   },
   {
     "company": "American Tall",
