@@ -133,6 +133,17 @@
   },
   {
     "company": "Sophos",
+    "title": "Sales Engineer - MSP",
+    "location": "Canada",
+    "country": "CA",
+    "salary": "CAD 146,000–244,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-03T20:40:40Z",
+    "apply_url": "https://jobs.ashbyhq.com/sophos/8dd2c426-e017-483a-996c-eca4aa12e059/application"
+  },
+  {
+    "company": "Sophos",
     "title": "Digital Forensics & Incident Response (DFIR) Intake &Triage Engineer",
     "location": "Canada",
     "country": "CA",
@@ -163,17 +174,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-30T23:27:41Z",
     "apply_url": "https://jobs.ashbyhq.com/klue/661ebeaf-86b3-4805-a7db-af720dc5069e/application"
-  },
-  {
-    "company": "Wealthsimple Technologies",
-    "title": "Senior Software Developer, Agentic Acceleration",
-    "location": "Remote (Canada)",
-    "country": "CA",
-    "salary": "CAD 154,400–193,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-30T19:41:15Z",
-    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/e9261541-3693-42f6-a3cf-8c6ce0317f0b/application"
   },
   {
     "company": "Maple Supply Chain Management Inc",
@@ -207,17 +207,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-13T19:48:04Z",
     "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
-  },
-  {
-    "company": "Sophos",
-    "title": "AI and Automation Engineer",
-    "location": "Canada",
-    "country": "CA",
-    "salary": "CAD 86,000–143,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-05T20:06:56Z",
-    "apply_url": "https://jobs.ashbyhq.com/sophos/29c083a6-c9b5-4710-b8f2-d6afe4efc411/application"
   },
   {
     "company": "Cerebras Systems",
@@ -999,17 +988,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-17T16:08:03Z",
     "apply_url": "https://gastronomous-technologies-inc.breezy.hr/p/1795caadab27-robotics-software-developer-embedded"
-  },
-  {
-    "company": "University of Alberta",
-    "title": "AMHSP Position Computational Clinician Scientist in the Genetic Epidemiology of Lipids Disorders",
-    "location": "Edmonton, AB, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-11-12T00:00:00Z",
-    "apply_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4626"
   },
   {
     "company": "BIS Safety Software",
