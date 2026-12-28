@@ -275,17 +275,6 @@
     "apply_url": "https://jobs.ashbyhq.com/klue/b8520907-ec93-4731-ab08-91453fbd19ad/application"
   },
   {
-    "company": "Nature Fresh Farms",
-    "title": "Software Developer",
-    "location": "Leamington, ON, CA",
-    "country": "CA",
-    "salary": "CAD 80,000–120,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-05T02:04:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d13b197-3630-4ace-b121-852e36d330b2&ccId=19000101_000001&lang=en_CA&jobId=9201037513362_1&source=CC2"
-  },
-  {
     "company": "Cerebras Systems",
     "title": "Regional Data Center Manager - Western Canada",
     "location": "Vancouver, CAN; Remote (CAN)",
@@ -1001,17 +990,6 @@
     "apply_url": "https://gastronomous-technologies-inc.breezy.hr/p/1795caadab27-robotics-software-developer-embedded"
   },
   {
-    "company": "University of Alberta",
-    "title": "AMHSP Position Computational Clinician Scientist in the Genetic Epidemiology of Lipids Disorders",
-    "location": "Edmonton, AB, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-11-12T00:00:00Z",
-    "apply_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4626"
-  },
-  {
     "company": "BIS Safety Software",
     "title": "Junior Data Analyst",
     "location": "Sherwood Park, Alberta",
@@ -1021,6 +999,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-11-09T21:40:55Z",
     "apply_url": "https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b/apply"
+  },
+  {
+    "company": "PolicyMe",
+    "title": "Senior Software Engineer (Remote)",
+    "location": "Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-06T00:00:00Z",
+    "apply_url": "https://jobs.lever.co/policyme/31811d16-ea14-4536-8b5c-31627c43a396/apply"
   },
   {
     "company": "Nord Quantique",
@@ -1175,6 +1164,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-01T14:28:39Z",
     "apply_url": "https://gastronomous-technologies-inc.breezy.hr/p/6804c6af9b72-co-op-mechatronics-engineer"
+  },
+  {
+    "company": "PolicyMe",
+    "title": "Software Engineer (Remote)",
+    "location": "Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-01T00:00:00Z",
+    "apply_url": "https://jobs.lever.co/policyme/8c468329-6b33-46d9-832d-1fb41ea8a5d1/apply"
   },
   {
     "company": "AlayaCare",
