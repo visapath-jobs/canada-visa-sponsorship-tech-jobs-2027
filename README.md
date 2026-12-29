@@ -1,17 +1,17 @@
 # Canada Visa Sponsorship & LMIA Tech Jobs 2027 · Software, AI, Engineering and Finance
 
-![Live Roles](https://img.shields.io/badge/Live_Roles-130-16794b) ![Updated Every 6h](https://img.shields.io/badge/Updated-Every_6h-0969da) ![Verified Apply Links](https://img.shields.io/badge/Verified-Apply_Links-0969da) ![Zero Agencies](https://img.shields.io/badge/Zero-Agencies-475569)
+![Live Roles](https://img.shields.io/badge/Live_Roles-131-16794b) ![Updated Every 6h](https://img.shields.io/badge/Updated-Every_6h-0969da) ![Verified Apply Links](https://img.shields.io/badge/Verified-Apply_Links-0969da) ![Zero Agencies](https://img.shields.io/badge/Zero-Agencies-475569)
 
 > [!TIP]
 > Want 3 live matches for your exact CV in 10 seconds (no signup)? Email your CV or 2 sentences to **`jobs@hire.visaspaths.com`** — or run a full AI ATS check on [VisaPath](https://visaspaths.com/?utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027).
 
 | Verified roles | With posted salary | Countries covered | Last sync (UTC) |
 | ---: | ---: | ---: | --- |
-| 130 | 29 | 1 | 2026-12-29 06:03 UTC |
+| 131 | 30 | 1 | 2026-12-29 12:05 UTC |
 
 **Sponsorship stated** = offered in the listing · **Registered employer** = government register match · **Statutory eligibility** = visa route may apply · **Remote** = off-site work, location rules may apply
 
-[Software engineering (37)](#software-engineering) · [AI and data (40)](#ai-and-data) · [Engineering (14)](#engineering) · [Product and finance (39)](#product-and-finance) · [Jobs JSON](data/jobs.json) · [Methodology](#how-we-check-openings)
+[Software engineering (37)](#software-engineering) · [AI and data (40)](#ai-and-data) · [Engineering (15)](#engineering) · [Product and finance (39)](#product-and-finance) · [Jobs JSON](data/jobs.json) · [Methodology](#how-we-check-openings)
 
 ## New in the last 7 days
 
@@ -76,8 +76,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Cohere | Forward Deployed Engineer, Infrastructure Specialist (Public Sector) | Ottawa; Canada · CA | CAD 215,000–385,000/year | Registered employer · Hybrid | 11d | [Apply](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Photonic | data engineer | CA | $101,000 annually | Registered employer | 11d | [Apply](https://www.jobbank.gc.ca/jobsearch/jobposting/50971336) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
-| Sophos | Digital Forensics &amp; Incident Response (DFIR) Intake &amp;Triage Engineer | Canada · CA | CAD 98,000–164,000/year | Registered employer · Remote | 25d | [Apply](https://jobs.ashbyhq.com/sophos/eee44fa8-4349-49f9-8796-9012a9a2f116/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Maple Supply Chain Management Inc | data engineer | Markham (ON) · CA | $48 hourly | Registered employer | 1mo | [Apply](https://www.jobbank.gc.ca/jobsearch/jobposting/50833691) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
+| Wealthsimple Technologies | Senior Data Scientist, Banking Data | Remote (Canada) · CA | CAD 154,400–193,000/year | Registered employer · Remote | 1mo | [Apply](https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Cerebras Systems | Regional Data Center Manager - Western Canada | Vancouver, CAN; Remote (CAN) · CA | CAD 150,000–210,000/year | Registered employer · Remote | 6mo | [Apply](https://jobs.ashbyhq.com/cerebras/c2d428d4-b32d-46e8-ae5d-37fe54fb9bf7/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Cerebras Systems | Applied Machine Learning Research Scientist | Toronto, CAN; Sunnyvale, CA · CA | CAD 131,976–181,467/year | Registered employer · Hybrid | 9mo | [Apply](https://jobs.ashbyhq.com/cerebras/d654a704-2c58-4ba6-9109-2c92aecb2503/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Saskatchewan Health Authority | HR Business Data Analyst | SK, Canada · CA | — | Registered employer | 6d | [Apply](https://emqk.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/149846) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
@@ -122,6 +122,7 @@
 | EBC Inc. | electrical engineer | Campbell River (BC) · CA | $90,000 to $140,000 hourly | Registered employer | 10d | [Apply](https://www.jobbank.gc.ca/jobsearch/jobposting/50972272) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Photonic | mechanical engineer | Coquitlam (BC) · CA | $94,200 annually | Registered employer | 17d | [Apply](https://www.jobbank.gc.ca/jobsearch/jobposting/50980085) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Sophos | Sales Engineer - MSP | Canada · CA | CAD 146,000–244,000/year | Registered employer · Remote | 25d | [Apply](https://jobs.ashbyhq.com/sophos/8dd2c426-e017-483a-996c-eca4aa12e059/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
+| Sophos | Digital Forensics &amp; Incident Response (DFIR) Intake &amp;Triage Engineer | Canada · CA | CAD 98,000–164,000/year | Registered employer · Remote | 25d | [Apply](https://jobs.ashbyhq.com/sophos/eee44fa8-4349-49f9-8796-9012a9a2f116/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Erritt Construction Ltd. | civil engineer | Stouffville (ON) · CA | $73.09 hourly | Registered employer | 28d | [Apply](https://www.jobbank.gc.ca/jobsearch/jobposting/50850722) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Nokia | Staff Mechanical Engineer | Canada · CA | — | Registered employer · Onsite | 6d | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43085) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Pomerleau | Assistant·e-gérant·e de projets - Civil &amp; Infrastructure - Future opportunité | Dorval, QC Montreal, QC Quebec, QC · CA | — | Registered employer | 13d | [Apply](https://pomerleau.avature.net/en_US/careers/JobDetail/Assistant-e-g-rant-e-de-projets-Civil-Infrastructure-Future-opportunit/4479) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
