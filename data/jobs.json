@@ -23,6 +23,17 @@
   },
   {
     "company": "Cohere",
+    "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
+    "location": "Toronto; Canada",
+    "country": "CA",
+    "salary": "CAD 280,000–415,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-18T02:19:10Z",
+    "apply_url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c/application"
+  },
+  {
+    "company": "Cohere",
     "title": "Software Engineer, Product Infrastructure — Cloud Platform",
     "location": "Canada; Ottawa; Toronto; Montreal",
     "country": "CA",
@@ -31,17 +42,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-18T02:17:27Z",
     "apply_url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8/application"
-  },
-  {
-    "company": "Photonic",
-    "title": "data engineer",
-    "location": "CA",
-    "country": "CA",
-    "salary": "$101,000 annually",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50971336"
   },
   {
     "company": "Sophos",
@@ -185,17 +185,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-29T00:00:00Z",
     "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691"
-  },
-  {
-    "company": "Cohere",
-    "title": "Software Engineer (ML Workload Platform)",
-    "location": "Canada",
-    "country": "CA",
-    "salary": "USD 175,000–325,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-19T00:07:49Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/kIkzZq/jobs/software-engineer-ml-workload-platform_ca_hcyzlebu"
   },
   {
     "company": "Wealthsimple Technologies",
@@ -617,17 +606,6 @@
   },
   {
     "company": "Royal Bank of Canada",
-    "title": "Data Engineer (Client, Finance & Payments Data Domain)",
-    "location": "TORONTO, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000195655"
-  },
-  {
-    "company": "Royal Bank of Canada",
     "title": "Senior Data Engineer",
     "location": "TORONTO, Ontario, Canada",
     "country": "CA",
@@ -702,6 +680,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T00:00:00Z",
     "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/G-rant-e-de-projets-Civil-Infrastructure-Future-opporutnit/4478"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "title": "Data Scientist, Global AML Transaction Monitoring",
+    "location": "TORONTO, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000190265"
   },
   {
     "company": "Royal Bank of Canada",
@@ -988,6 +977,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-17T16:08:03Z",
     "apply_url": "https://gastronomous-technologies-inc.breezy.hr/p/1795caadab27-robotics-software-developer-embedded"
+  },
+  {
+    "company": "University of Alberta",
+    "title": "AMHSP Position Computational Clinician Scientist in the Genetic Epidemiology of Lipids Disorders",
+    "location": "Edmonton, AB, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-12T00:00:00Z",
+    "apply_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4626"
   },
   {
     "company": "BIS Safety Software",
