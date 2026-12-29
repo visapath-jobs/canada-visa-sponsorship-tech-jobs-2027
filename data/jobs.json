@@ -44,6 +44,28 @@
     "apply_url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8/application"
   },
   {
+    "company": "Cohere",
+    "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
+    "location": "Ottawa; Canada",
+    "country": "CA",
+    "salary": "CAD 215,000–385,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-18T01:41:50Z",
+    "apply_url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0/application"
+  },
+  {
+    "company": "Photonic",
+    "title": "data engineer",
+    "location": "CA",
+    "country": "CA",
+    "salary": "$101,000 annually",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50971336"
+  },
+  {
     "company": "Sophos",
     "title": "Product Marketing Manager, Network Security",
     "location": "Canada",
@@ -75,17 +97,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T21:44:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&ccId=19000101_000001&lang=en_US&jobId=9202700962429_152&source=CC2"
-  },
-  {
-    "company": "Cohere",
-    "title": "Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)",
-    "location": "Canada; Calgary; Vancouver; Toronto; Montreal",
-    "country": "CA",
-    "salary": "CAD 30/hour",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-15T19:56:03Z",
-    "apply_url": "https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31/application"
   },
   {
     "company": "ARxIUM INC",
@@ -187,17 +198,6 @@
     "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691"
   },
   {
-    "company": "Wealthsimple Technologies",
-    "title": "Senior Data Scientist, Banking Data",
-    "location": "Remote (Canada)",
-    "country": "CA",
-    "salary": "CAD 154,400–193,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-13T19:48:04Z",
-    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
-  },
-  {
     "company": "Cerebras Systems",
     "title": "Senior Software Engineer, ML API – AI Inference",
     "location": "Toronto, CAN; Sunnyvale, CA",
@@ -264,6 +264,17 @@
     "apply_url": "https://jobs.ashbyhq.com/klue/b8520907-ec93-4731-ab08-91453fbd19ad/application"
   },
   {
+    "company": "Nature Fresh Farms",
+    "title": "Software Developer",
+    "location": "Leamington, ON, CA",
+    "country": "CA",
+    "salary": "CAD 80,000–120,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-05T02:04:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d13b197-3630-4ace-b121-852e36d330b2&ccId=19000101_000001&lang=en_CA&jobId=9201037513362_1&source=CC2"
+  },
+  {
     "company": "Cerebras Systems",
     "title": "Regional Data Center Manager - Western Canada",
     "location": "Vancouver, CAN; Remote (CAN)",
@@ -308,81 +319,26 @@
     "apply_url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D83825&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29150"
   },
   {
+    "company": "Klue",
+    "title": "Software Engineer, DevOps & Security",
+    "location": "Vancouver, British Columbia",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-28T22:48:07Z",
+    "apply_url": "https://jobs.ashbyhq.com/klue/43dec234-9227-4082-8a2e-4c3fa83d1fd0/application"
+  },
+  {
     "company": "Dexterra",
     "title": "Chef Manager",
-    "location": "Mississauga, Peel region",
+    "location": "Mississauga, ON, Canada",
     "country": "CA",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-25T03:04:06Z",
-    "apply_url": "https://www.adzuna.ca/details/6020578123?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Huawei Technologies Canada Co., Ltd.",
-    "title": "Compiler Engineer",
-    "location": "Unionville, York region",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T23:28:54Z",
-    "apply_url": "https://www.adzuna.ca/details/6020367001?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "WSP Canada",
-    "title": "Lead Mechanical Engineer, Resources",
-    "location": "Sudbury region, Ontario",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T20:29:20Z",
-    "apply_url": "https://www.adzuna.ca/details/6020287034?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "WSP Canada",
-    "title": "Mechanical Designer",
-    "location": "Sudbury region, Ontario",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T20:29:20Z",
-    "apply_url": "https://www.adzuna.ca/details/6020287039?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "WSP Canada",
-    "title": "Mechanical Layout Designer",
-    "location": "Sudbury region, Ontario",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T20:29:20Z",
-    "apply_url": "https://www.adzuna.ca/details/6020287038?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "WSP Canada",
-    "title": "Piping Engineer, Resources",
-    "location": "Sudbury region, Ontario",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T20:29:20Z",
-    "apply_url": "https://www.adzuna.ca/details/6020287037?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Gastronomous Technologies Inc.",
-    "title": "Mechanical Engineering Technician",
-    "location": "Oakville, Halton",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T18:06:32Z",
-    "apply_url": "https://www.adzuna.ca/land/ad/6020221241?se=UoPjoEgA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=fdc573a8&v=E53D344D9899104F79012C0E4008B9B3725E89B3"
+    "posted_at": "2026-12-24T15:39:35Z",
+    "apply_url": "https://jobs.smartrecruiters.com/dexterra/744000168904759"
   },
   {
     "company": "BPA",
@@ -438,17 +394,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-23T17:22:18Z",
     "apply_url": "https://jobs.lever.co/skyboxlabs/3cdaf219-2fbc-44a3-b285-c0e9a8b713a1/apply"
-  },
-  {
-    "company": "Roots",
-    "title": "Production Manager - Leather Factory",
-    "location": "Toronto, Ontario",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T05:39:34Z",
-    "apply_url": "https://www.adzuna.ca/details/6018125167?utm_medium=api&utm_source=fdc573a8"
   },
   {
     "company": "Nokia",
@@ -605,6 +550,28 @@
     "apply_url": "https://jobs.dayforcehcm.com/en-CA/bpapointca/CANDIDATEPORTAL/jobs/8965/apply"
   },
   {
+    "company": "Pomerleau",
+    "title": "Bid Manager - Toronto",
+    "location": "Toronto, ON",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/Bid-Manager-Toronto/4488"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "title": "Data Engineer (Client, Finance & Payments Data Domain)",
+    "location": "TORONTO, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000195655"
+  },
+  {
     "company": "Royal Bank of Canada",
     "title": "Senior Data Engineer",
     "location": "TORONTO, Ontario, Canada",
@@ -669,28 +636,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T00:00:00Z",
     "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/Directeur-trice-de-projets-Civil-Infrastructure-Future-opporutnit/4480"
-  },
-  {
-    "company": "Pomerleau",
-    "title": "Gérant·e de projets - Civil & Infrastructure - Future opporutnité",
-    "location": "Dorval, QC Montreal, QC Quebec, QC",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/G-rant-e-de-projets-Civil-Infrastructure-Future-opporutnit/4478"
-  },
-  {
-    "company": "Royal Bank of Canada",
-    "title": "Data Scientist, Global AML Transaction Monitoring",
-    "location": "TORONTO, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000190265"
   },
   {
     "company": "Royal Bank of Canada",
@@ -867,6 +812,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-30T00:00:00Z",
     "apply_url": "https://jobs.jobvite.com/resolver/job/ohz9Bfwk/apply"
+  },
+  {
+    "company": "Gastronomous Technologies Inc.",
+    "title": "Mechanical Engineering Technician",
+    "location": "Oakville, ON",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-27T16:41:42Z",
+    "apply_url": "https://gastronomous-technologies-inc.breezy.hr/p/79523b130176-mechanical-engineering-technician"
   },
   {
     "company": "Adastra Corporation",
@@ -1076,6 +1032,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-21T04:00:00Z",
     "apply_url": "https://jobs.dayforcehcm.com/en-US/lavieenrose/candidateportal/jobs/147020/apply"
+  },
+  {
+    "company": "Nord Quantique",
+    "title": "materials scientist",
+    "location": "Sherbrooke (QC)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-21T00:00:00Z",
+    "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50548848"
   },
   {
     "company": "Pattison Food Group",
@@ -1386,6 +1353,17 @@
     "apply_url": "https://mobsquad.io/join-team/?gh_jid=4521772002"
   },
   {
+    "company": "Image Engine Design",
+    "title": "General Application - Technology (IT, Software Engineering, Workflow, Pipeline Support, TAs)",
+    "location": "Vancouver, British Columbia, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2019-05-01T00:00:00Z",
+    "apply_url": "https://imageengine.bamboohr.com/careers/19"
+  },
+  {
     "company": "GIRO",
     "title": "Senior Data & Database Engineer",
     "location": "Montreal, Rosemont",
@@ -1428,6 +1406,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-speech-audio-ai/c/new"
+  },
+  {
+    "company": "Huawei Technologies Canada Co., Ltd.",
+    "title": "Engineer - AI-Driven Software & Automation",
+    "location": "Markham, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://huaweicanada.recruitee.com/o/engineer-ai-driven-software-automation-3/c/new"
   },
   {
     "company": "Resmed",
