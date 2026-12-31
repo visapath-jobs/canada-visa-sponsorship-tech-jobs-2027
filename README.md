@@ -1,17 +1,17 @@
 # Canada Visa Sponsorship & LMIA Tech Jobs 2027 · Software, AI, Engineering and Finance
 
-![Live Roles](https://img.shields.io/badge/Live_Roles-126-16794b) ![Updated Every 6h](https://img.shields.io/badge/Updated-Every_6h-0969da) ![Verified Apply Links](https://img.shields.io/badge/Verified-Apply_Links-0969da) ![Zero Agencies](https://img.shields.io/badge/Zero-Agencies-475569)
+![Live Roles](https://img.shields.io/badge/Live_Roles-124-16794b) ![Updated Every 6h](https://img.shields.io/badge/Updated-Every_6h-0969da) ![Verified Apply Links](https://img.shields.io/badge/Verified-Apply_Links-0969da) ![Zero Agencies](https://img.shields.io/badge/Zero-Agencies-475569)
 
 > [!TIP]
 > Want 3 live matches for your exact CV in 10 seconds (no signup)? Email your CV or 2 sentences to **`jobs@hire.visaspaths.com`** — or run a full AI ATS check on [VisaPath](https://visaspaths.com/?utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027).
 
 | Verified roles | With posted salary | Countries covered | Last sync (UTC) |
 | ---: | ---: | ---: | --- |
-| 126 | 35 | 1 | 2026-12-31 06:04 UTC |
+| 124 | 35 | 1 | 2026-12-31 12:03 UTC |
 
 **Sponsorship stated** = offered in the listing · **Registered employer** = government register match · **Statutory eligibility** = visa route may apply · **Remote** = off-site work, location rules may apply
 
-[Software engineering (36)](#software-engineering) · [AI and data (38)](#ai-and-data) · [Engineering (13)](#engineering) · [Product and finance (39)](#product-and-finance) · [Jobs JSON](data/jobs.json) · [Methodology](#how-we-check-openings)
+[Software engineering (34)](#software-engineering) · [AI and data (38)](#ai-and-data) · [Engineering (13)](#engineering) · [Product and finance (39)](#product-and-finance) · [Jobs JSON](data/jobs.json) · [Methodology](#how-we-check-openings)
 
 ## New in the last 7 days
 
@@ -52,13 +52,11 @@
 | Wealthsimple Technologies | Staff Software Engineer, ML Platform | Remote (Canada) · CA | — | Registered employer · Remote | 1mo | [Apply](https://jobs.ashbyhq.com/wealthsimple/c51f3ae9-5861-44e7-ab04-264a135910a1/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Nokia | Software Development Engineer | Canada · CA | — | Registered employer · Onsite | 1mo | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42107) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Gastronomous Technologies Inc. | Robotics Software Developer (Embedded) | Oakville, ON · CA | — | Registered employer | 1mo | [Apply](https://gastronomous-technologies-inc.breezy.hr/p/1795caadab27-robotics-software-developer-embedded) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
-| PolicyMe | Senior Software Engineer (Remote) | Canada · CA | — | Registered employer · Remote | 1mo | [Apply](https://jobs.lever.co/policyme/31811d16-ea14-4536-8b5c-31627c43a396/apply) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | MobSquad | Computer Vision Engineer | Toronto, Ontario, Canada · CA | — | Registered employer | 2mo | [Apply](https://mobsquad.io/join-team/?gh_jid=8893592002) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | FISPAN | Software Engineer | Vancouver, Canada · CA | — | Registered employer | 2mo | [Apply](https://www.welcometothejungle.com/en/companies/s4KasI/jobs/software-engineer_vancouver_fhbaavql) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Novisto | Senior AI Engineer | Montreal · CA | — | Registered employer | 2mo | [Apply](https://novisto.com/company/careers/job-openings?gh_jid=4744257005) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Gastronomous Technologies Inc. | Co-Op Embedded Software Engineer | Oakville, ON · CA | — | Registered employer | 3mo | [Apply](https://gastronomous-technologies-inc.breezy.hr/p/85ac5afe8db4-co-op-embedded-software-engineer) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Gastronomous Technologies Inc. | Co-Op Mechatronics Engineer | Oakville, ON · CA | — | Registered employer | 3mo | [Apply](https://gastronomous-technologies-inc.breezy.hr/p/6804c6af9b72-co-op-mechatronics-engineer) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
-| PolicyMe | Software Engineer (Remote) | Canada · CA | — | Registered employer · Remote | 3mo | [Apply](https://jobs.lever.co/policyme/8c468329-6b33-46d9-832d-1fb41ea8a5d1/apply) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | BRP | Embedded Software Engineer | Valcourt, CA-Quebec, Canada · CA | — | Registered employer | 4mo | [Apply](https://careers.brp.com/global/en/job/36325) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Engineered Intelligence Inc. | Senior Integrations Developer / AI Data Integration Engineer | Mississauga, Ontario, Canada · CA | — | Registered employer | 6mo | [Apply](https://engineeredintel.bamboohr.com/careers/75) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | MobSquad | Senior Software Engineer | Canada · CA | — | Registered employer | 80mo | [Apply](https://mobsquad.io/join-team/?gh_jid=4095825002) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
