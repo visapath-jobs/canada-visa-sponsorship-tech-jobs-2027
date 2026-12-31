@@ -264,6 +264,17 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d355e8f6-9a6c-48a9-b7ba-45a41dc5daad&ccId=9200648065638_2&lang=en_CA&jobId=9201878333113_2&source=CC2"
   },
   {
+    "company": "Wealthsimple Technologies",
+    "title": "Senior Data Scientist, Banking Data",
+    "location": "Remote (Canada)",
+    "country": "CA",
+    "salary": "CAD 154,400–193,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-13T19:48:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
+  },
+  {
     "company": "Cerebras Systems",
     "title": "Senior Software Engineer, ML API – AI Inference",
     "location": "Toronto, CAN; Sunnyvale, CA",
@@ -361,17 +372,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-05-28T18:46:36Z",
     "apply_url": "https://jobs.ashbyhq.com/neofinancial/f9c3ac20-efe3-4e1a-986a-80a3dfd4b487/application"
-  },
-  {
-    "company": "Cerebras Systems",
-    "title": "Applied Machine Learning Research Scientist",
-    "location": "Toronto, CAN; Sunnyvale, CA",
-    "country": "CA",
-    "salary": "CAD 131,976–181,467/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-03-05T22:03:05Z",
-    "apply_url": "https://jobs.ashbyhq.com/cerebras/d654a704-2c58-4ba6-9109-2c92aecb2503/application"
   },
   {
     "company": "Tempo",
@@ -572,6 +572,17 @@
     "apply_url": "https://pfg.wd3.myworkdayjobs.com/PFGCareers/job/Langley-Office---Langley-BC/Data-Analyst-2_R-00042427"
   },
   {
+    "company": "Pomerleau",
+    "title": "Senior Project Manager",
+    "location": "Halifax, NS",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/Senior-Project-Manager/1616"
+  },
+  {
     "company": "Accenture",
     "title": "AI & Data - Data Analyst/Tester Consultant",
     "location": "Mississauga, 1 City Centre, DCN | Montreal, 1981 McGill College, ACN Tech",
@@ -702,17 +713,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T00:00:00Z",
     "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/Directeur-trice-de-projets-Civil-Infrastructure-Future-opporutnit/4480"
-  },
-  {
-    "company": "Pomerleau",
-    "title": "Gérant·e de projets - Civil & Infrastructure - Future opporutnité",
-    "location": "Dorval, QC Montreal, QC Quebec, QC",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "apply_url": "https://pomerleau.avature.net/en_US/careers/JobDetail/G-rant-e-de-projets-Civil-Infrastructure-Future-opporutnit/4478"
   },
   {
     "company": "Royal Bank of Canada",
@@ -1177,6 +1177,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/tc4Itu/jobs/product-marketing-manager_toronto_rkhyezsc"
   },
   {
+    "company": "Cerebras Systems",
+    "title": "AI Datacenter Infra engineer",
+    "location": "Toronto, CAN; Remote (US); Sunnyvale, CA",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-09-21T20:18:18Z",
+    "apply_url": "https://jobs.ashbyhq.com/cerebras/3a943706-87b4-4a0f-b1ac-70d1ff3d00e2/application"
+  },
+  {
     "company": "American Tall",
     "title": "Senior Product Development Manager",
     "location": "Mississauga",
@@ -1417,16 +1428,5 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://huaweicanada.recruitee.com/o/engineer-ai-driven-software-automation-3/c/new"
-  },
-  {
-    "company": "Resmed",
-    "title": "Senior Security Engineer (Data Security)",
-    "location": "CA Canada (ResMed Halifax - Remote)",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/CA-Canada-ResMed-Halifax---Remote/Sr-Security-Engineer_JR_049614-1"
   }
 ]
