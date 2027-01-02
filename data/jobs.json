@@ -440,28 +440,6 @@
     "apply_url": "https://pfg.wd3.myworkdayjobs.com/PFGCareers/job/Langley-Office---Langley-BC/Data-Engineer-2_R-00042400-1"
   },
   {
-    "company": "SkyBox Labs",
-    "title": "Senior Full Stack Game Engineer (Client & Backend)",
-    "location": "Burnaby, Greater Vancouver",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-25T05:45:17Z",
-    "apply_url": "https://www.adzuna.ca/details/6020680148?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "SkyBox Labs",
-    "title": "Full Stack Game Engineer (Client & Backend)",
-    "location": "Burnaby, Greater Vancouver",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T05:40:31Z",
-    "apply_url": "https://www.adzuna.ca/details/6019719088?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
     "company": "BPA",
     "title": "Mechanical Building Engineer",
     "location": "Gatineau, QC, CA",
@@ -515,6 +493,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-23T18:08:19Z",
     "apply_url": "https://jobs.lever.co/skyboxlabs/5ec44e56-a9cf-42f2-a7f4-8734e28ed903/apply"
+  },
+  {
+    "company": "SkyBox Labs",
+    "title": "Senior Full Stack Game Engineer (Client & Backend)",
+    "location": "Burnaby, British Columbia",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T17:22:18Z",
+    "apply_url": "https://jobs.lever.co/skyboxlabs/3cdaf219-2fbc-44a3-b285-c0e9a8b713a1/apply"
   },
   {
     "company": "Nokia",
@@ -603,6 +592,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T00:00:00Z",
     "apply_url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mississauga-1-City-Centre-DCN/SAP-Data-Designer_R00382325"
+  },
+  {
+    "company": "SkyBox Labs",
+    "title": "Full Stack Game Engineer (Client & Backend)",
+    "location": "Burnaby, British Columbia",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-18T21:56:38Z",
+    "apply_url": "https://jobs.lever.co/skyboxlabs/dc639ddb-d91e-4d01-a388-ba40b0aceb2e/apply"
   },
   {
     "company": "BPA",
