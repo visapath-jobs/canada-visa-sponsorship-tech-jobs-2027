@@ -385,6 +385,17 @@
     "apply_url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D83825&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29150"
   },
   {
+    "company": "Wealthsimple Technologies",
+    "title": "Senior Software Developer, Family Products",
+    "location": "Remote (Canada)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-29T16:58:13Z",
+    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225/application"
+  },
+  {
     "company": "Klue",
     "title": "Software Engineer, DevOps & Security",
     "location": "Vancouver, British Columbia",
@@ -770,6 +781,17 @@
     "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42104"
   },
   {
+    "company": "Sherweb",
+    "title": "Product Owner, Integration Hub",
+    "location": "Québec, Province, QC, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T20:42:45Z",
+    "apply_url": "https://recruiting.ultipro.ca/SHE5001SHER/JobBoard/167a1750-904f-40d0-baae-97445bab89ea/OpportunityDetail?opportunityId=188e685d-429b-445c-b74d-83faa20711b4"
+  },
+  {
     "company": "BRP",
     "title": "Data Scientist, Customer Analytics",
     "location": "Sherbrooke, CA-Quebec, Canada",
@@ -878,17 +900,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-27T05:00:00Z",
     "apply_url": "https://careers-adastragrp.icims.com/jobs/5937/senior-data-engineer/job?in_iframe=1"
-  },
-  {
-    "company": "Wealthsimple Technologies",
-    "title": "Staff Software Engineer, ML Platform",
-    "location": "Remote (Canada)",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-25T20:18:08Z",
-    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/c51f3ae9-5861-44e7-ab04-264a135910a1/application"
   },
   {
     "company": "BRP",
@@ -1010,6 +1021,28 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-01T18:37:18Z",
     "apply_url": "https://jobs.lever.co/osedea/807ed57e-c8f6-4971-a4f3-0be594bfc950/apply"
+  },
+  {
+    "company": "OSEDEA",
+    "title": "Applied AI Scientist",
+    "location": "Montreal (EN)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-01T18:32:03Z",
+    "apply_url": "https://jobs.lever.co/osedea/ebb1bdd7-fa2e-45a3-932d-f479ba0c31e1/apply"
+  },
+  {
+    "company": "SkyBox Labs",
+    "title": "Senior Rendering Engineer (UE5)",
+    "location": "Burnaby, British Columbia",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-24T00:35:05Z",
+    "apply_url": "https://jobs.lever.co/skyboxlabs/dfb6e1c8-cdbe-4e67-a5b2-1b5c39cd9326/apply"
   },
   {
     "company": "La Vie en Rose",
@@ -1320,47 +1353,25 @@
     "apply_url": "https://imageengine.bamboohr.com/careers/19"
   },
   {
-    "company": "Huawei Technologies Canada Co., Ltd.",
-    "title": "Co-op Engineer - AI Software Engineering",
-    "location": "Markham, Ontario, Canada",
+    "company": "agileDSS",
+    "title": "Développeur Big Data AWS",
+    "location": "Montréal, Québec, Canada",
     "country": "CA",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": null,
-    "apply_url": "https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering/c/new"
+    "apply_url": "https://agiledss.recruitee.com/o/developpeur-big-data-aws/c/new"
   },
   {
-    "company": "Huawei Technologies Canada Co., Ltd.",
-    "title": "Co-op Engineer - Machine Learning and AI Infrastructure",
-    "location": "Markham, Ontario, Canada",
+    "company": "agileDSS",
+    "title": "Développeur Big Data Databricks",
+    "location": "Montréal, Québec, Canada",
     "country": "CA",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": null,
-    "apply_url": "https://huaweicanada.recruitee.com/o/co-op-engineer-machine-learning-and-ai-infrastructure/c/new"
-  },
-  {
-    "company": "Huawei Technologies Canada Co., Ltd.",
-    "title": "Co-op Researcher - Machine Learning, Speech & Audio AI",
-    "location": "Markham, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-speech-audio-ai/c/new"
-  },
-  {
-    "company": "Huawei Technologies Canada Co., Ltd.",
-    "title": "Engineer - AI-Driven Software & Automation",
-    "location": "Markham, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://huaweicanada.recruitee.com/o/engineer-ai-driven-software-automation-3/c/new"
+    "apply_url": "https://agiledss.recruitee.com/o/developpeur-big-data-databricks/c/new"
   }
 ]
