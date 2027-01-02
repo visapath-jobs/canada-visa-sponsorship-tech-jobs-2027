@@ -7,7 +7,7 @@
 
 | Verified roles | With posted salary | Countries covered | Last sync (UTC) |
 | ---: | ---: | ---: | --- |
-| 124 | 35 | 1 | 2027-01-02 06:05 UTC |
+| 124 | 35 | 1 | 2027-01-02 12:04 UTC |
 
 **Sponsorship stated** = offered in the listing · **Registered employer** = government register match · **Statutory eligibility** = visa route may apply · **Remote** = off-site work, location rules may apply
 
@@ -61,7 +61,7 @@
 | MobSquad | Machine Learning Engineer | Canada · CA | — | Registered employer | 80mo | [Apply](https://mobsquad.io/join-team/?gh_jid=4095824002) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Image Engine Design | General Application - Technology (IT, Software Engineering, Workflow, Pipeline Support, TAs) | Vancouver, British Columbia, Canada · CA | — | Registered employer | 93mo | [Apply](https://imageengine.bamboohr.com/careers/19) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 | Huawei Technologies Canada Co., Ltd. | Co-op Engineer - AI Software Engineering | Markham, Ontario, Canada · CA | — | Registered employer | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering/c/new) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
-| Huawei Technologies Canada Co., Ltd. | Co-op Software Engineer - AI System &amp; Infrastructure | Vancouver, British Columbia, Canada · CA | — | Registered employer | — | [Apply](https://huaweicanada.recruitee.com/o/co-opsoftware-engineer-ai-system-infrastructure-2-3/c/new) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
+| Huawei Technologies Canada Co., Ltd. | Engineer - AI-Driven Software &amp; Automation | Markham, Ontario, Canada · CA | — | Registered employer | — | [Apply](https://huaweicanada.recruitee.com/o/engineer-ai-driven-software-automation-3/c/new) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=canada-visa-sponsorship-tech-jobs-2027) |
 
 ## AI and data
 
